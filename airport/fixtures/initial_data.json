@@ -1,0 +1,104 @@
+[
+  {
+    "model": "airport.airplanetype",
+    "pk": 1,
+    "fields": { "name": "Narrow-body" }
+  },
+  {
+    "model": "airport.airplanetype",
+    "pk": 2,
+    "fields": { "name": "Wide-body" }
+  },
+  {
+    "model": "airport.airplane",
+    "pk": 1,
+    "fields": { "name": "Boeing 737", "rows": 30, "seats_in_row": 6, "airplane_type": 1 }
+  },
+  {
+    "model": "airport.airplane",
+    "pk": 2,
+    "fields": { "name": "Airbus A380", "rows": 50, "seats_in_row": 10, "airplane_type": 2 }
+  },
+  {
+    "model": "airport.airport",
+    "pk": 1,
+    "fields": { "name": "Boryspil International Airport", "closest_big_city": "Kyiv" }
+  },
+  {
+    "model": "airport.airport",
+    "pk": 2,
+    "fields": { "name": "El Prat Airport", "closest_big_city": "Barcelona" }
+  },
+  {
+    "model": "airport.airport",
+    "pk": 3,
+    "fields": { "name": "Heathrow Airport", "closest_big_city": "London" }
+  },
+  {
+    "model": "airport.route",
+    "pk": 1,
+    "fields": { "source": 1, "destination": 2, "distance": 2800 }
+  },
+  {
+    "model": "airport.route",
+    "pk": 2,
+    "fields": { "source": 1, "destination": 3, "distance": 2400 }
+  },
+  {
+    "model": "airport.crew",
+    "pk": 1,
+    "fields": { "first_name": "John", "last_name": "Smith" }
+  },
+  {
+    "model": "airport.crew",
+    "pk": 2,
+    "fields": { "first_name": "Anna", "last_name": "Kovalenko" }
+  },
+  {
+    "model": "airport.crew",
+    "pk": 3,
+    "fields": { "first_name": "Oleh", "last_name": "Petrenko" }
+  },
+  {
+    "model": "airport.flight",
+    "pk": 1,
+    "fields": {
+      "route": 1,
+      "airplane": 1,
+      "departure_time": "2024-06-01T08:00:00Z",
+      "arrival_time": "2024-06-01T11:00:00Z",
+      "crew": [1, 2]
+    }
+  },
+  {
+    "model": "airport.flight",
+    "pk": 2,
+    "fields": {
+      "route": 2,
+      "airplane": 2,
+      "departure_time": "2024-06-02T14:00:00Z",
+      "arrival_time": "2024-06-02T16:30:00Z",
+      "crew": [2, 3]
+    }
+  },
+  {
+    "model": "airport.order",
+    "pk": 1,
+    "fields": { "user": 1, "created_at": "2024-06-01T10:00:00Z" }
+  },
+  {
+    "model": "airport.ticket",
+    "pk": 1,
+    "fields": { "row": 1, "seat": 1, "flight": 1, "order": 1 }
+  },
+  {
+    "model": "airport.ticket",
+    "pk": 2,
+    "fields": { "row": 1, "seat": 2, "flight": 1, "order": 1 }
+  },
+  {
+    "model": "airport.ticket",
+    "pk": 3,
+    "fields": { "row": 2, "seat": 1, "flight": 2, "order": 1 }
+  }
+]
